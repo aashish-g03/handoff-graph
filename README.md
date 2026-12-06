@@ -30,6 +30,8 @@ Measured on two held-out periods of real microsoft/vscode issues (summer n = 1,1
 
 **Demo video (2:51):** https://youtu.be/zMDPJWjogcw
 **Write-up:** [Same AI, with and without memory](https://dev.to/aashish_g/same-ai-with-and-without-memory-a-falkordb-graph-took-issue-routing-from-18-to-74-3812) (dev.to).
+
+**Project page:** [aashishgupta.tech/projects/handoff-graph](https://www.aashishgupta.tech/projects/handoff-graph/)
 **Try it in the browser:** https://handoff-graph.up.railway.app/ (live routing on real VS Code issues, the memory explorer, and the recorded replay).
 **Live MCP server:** `https://handoff-graph.up.railway.app/mcp` (tools: `route_issue`, `handoff_history`, `record_handoff`; writes are disabled on the public server).
 
